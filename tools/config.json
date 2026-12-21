@@ -1,0 +1,33 @@
+{
+ "n": 3370,
+ "name": "Measurement & Units Explorer",
+ "function": "explores unit conversions term by term: nth term, running sum, average and what comes next",
+ "palette": "#fda4af",
+ "layout": "split",
+ "port": 33700,
+ "defaults": [
+  2.5,
+  100.0,
+  10.0,
+  1.0
+ ],
+ "result": [
+  902.5,
+  4525.0,
+  452.5,
+  1002.5
+ ],
+ "inputs": [
+  "First term",
+  "Step between terms",
+  "How many terms",
+  "Scale factor"
+ ],
+ "outputs": [
+  "Last term",
+  "Sum of terms",
+  "Average term",
+  "Next term"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"14\" y=\"48\" width=\"92\" height=\"26\" rx=\"5\" fill=\"none\" stroke=\"#fda4af\" stroke-width=\"7\"/><path d=\"M32 48 V64 M52 48 V64 M72 48 V64 M92 48 V64\" stroke=\"#fda4af\" stroke-width=\"5\"/></svg>"
+}
